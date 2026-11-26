@@ -34,6 +34,9 @@ StudySpark/
 └── script.js       # JS functionality
 
 ---
+**Acess Link:** https://kondakakarla.github.io/StudySpark/
+---
+
 **⚡ Future Enhancements**
 Backend integration for storing tasks.
 Notifications for deadlines.
